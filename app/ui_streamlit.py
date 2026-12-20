@@ -233,6 +233,18 @@ def _extract_highlight_terms(res: Dict[str, Any]) -> List[str]:
     return list(dict.fromkeys(terms))
 
 
+def _escape_streamlit_dollars(md_text: str) -> str:
+    """Escape literal '$' outside inline code spans so Streamlit doesn't render KaTeX math."""
+    parts = re.split(r"(`[^`]*`)", md_text)
+    out = []
+    for i, part in enumerate(parts):
+        if i % 2 == 1:
+            out.append(part)
+        else:
+            out.append(part.replace("$", r"\$"))
+    return "".join(out)
+
+
 def _render_result_details(res: Dict[str, Any], label_prefix: str = "") -> None:
     ver = res["verification"]
     plan = res["plan"]
@@ -243,9 +255,8 @@ def _render_result_details(res: Dict[str, Any], label_prefix: str = "") -> None:
         f"<span class='badge badge-vec'>{res['llm_provider']}</span>",
         unsafe_allow_html=True,
     )
-    st.markdown('<div class="answer-card">', unsafe_allow_html=True)
-    st.markdown(res["answer"])
-    st.markdown("</div>", unsafe_allow_html=True)
+    with st.container(border=True):
+        st.markdown(_escape_streamlit_dollars(res["answer"]))
 
     c1, c2, c3, c4 = st.columns(4)
     c1.metric("Groundedness", f"{ver['groundedness_score']*100:.0f}%")
@@ -540,9 +551,9 @@ def main() -> None:
 
             m1, m2, m3, m4, m5 = st.columns(5)
             m1.metric(
-                "Overall Accuracy",
+                "Accuracy",
                 f"{hyb['overall_fact_accuracy_pct']}%",
-                delta=f"{hyb['overall_fact_accuracy_pct'] - vec['overall_fact_accuracy_pct']:+.1f} pp vs Vector",
+                delta=f"{hyb['overall_fact_accuracy_pct'] - vec['overall_fact_accuracy_pct']:+.1f} pp",
             )
             m2.metric(
                 "Groundedness",
@@ -555,14 +566,14 @@ def main() -> None:
                 delta=f"{hyb['citation_accuracy_pct'] - vec['citation_accuracy_pct']:+.1f} pp",
             )
             m4.metric(
-                "Abstention Acc.",
+                "Abstention",
                 f"{hyb['abstention_accuracy_pct']}%",
                 delta=f"{hyb['abstention_accuracy_pct'] - vec['abstention_accuracy_pct']:+.1f} pp",
             )
             m5.metric(
                 "p95 Latency",
-                f"{hyb['p95_latency_ms']:.1f} ms",
-                delta=f"{hyb['p95_latency_ms'] - vec['p95_latency_ms']:+.1f} ms",
+                f"{hyb['p95_latency_ms']:.0f} ms",
+                delta=f"{hyb['p95_latency_ms'] - vec['p95_latency_ms']:+.0f} ms",
                 delta_color="inverse",
             )
 
@@ -586,7 +597,7 @@ def main() -> None:
                 color_discrete_map={"Plain Vector RAG": "#94A3B8", "Hybrid RAG": "#4F46E5"},
                 title="Plain Vector RAG vs. Hybrid RAG (SQL + BM25 + FAISS + Reranker)",
             )
-            fig_eval.update_layout(height=360, yaxis_range=[0, 112], margin=dict(l=20, r=20, t=42, b=20))
+            fig_eval.update_layout(height=380, yaxis_range=[0, 114], margin=dict(l=20, r=20, t=64, b=20))
             st.plotly_chart(fig_eval, use_container_width=True)
 
             # Per-category table
