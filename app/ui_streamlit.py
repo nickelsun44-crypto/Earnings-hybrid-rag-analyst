@@ -69,7 +69,13 @@ st.markdown(
         background-color: #F8FAFC;
         border: 1px solid #E2E8F0;
         border-radius: 10px;
-        padding: 0.55rem 0.75rem;
+        padding: 0.45rem 0.55rem;
+    }
+    [data-testid="stMetricLabel"] p {
+        font-size: 0.76rem !important;
+    }
+    [data-testid="stMetricValue"] {
+        font-size: 1.28rem !important;
     }
     </style>
     """,
