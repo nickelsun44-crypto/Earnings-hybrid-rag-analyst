@@ -40,10 +40,18 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 
-# Subtle polished analyst styling
+# Clean white / institutional light analyst styling
 st.markdown(
     """
     <style>
+    .stApp, [data-testid="stAppViewContainer"], [data-testid="stHeader"] {
+        background-color: #FFFFFF;
+        color: #0F172A;
+    }
+    [data-testid="stSidebar"] {
+        background-color: #F8FAFC;
+        border-right: 1px solid #E2E8F0;
+    }
     .block-container { padding-top: 1.4rem; padding-bottom: 2rem; }
     .badge {
         display: inline-block; padding: 0.18rem 0.6rem; border-radius: 999px;
@@ -56,15 +64,13 @@ st.markdown(
     .badge-vec { background: #F1F5F9; color: #334155; border: 1px solid #CBD5E1; }
     .badge-ok { background: #D1FAE5; color: #065F46; border: 1px solid #6EE7B7; }
     .badge-warn { background: #FEF3C7; color: #92400E; border: 1px solid #FCD34D; }
-    .answer-card {
-        border: 1px solid rgba(148, 163, 184, 0.35);
-        border-radius: 10px;
-        padding: 1rem 1.2rem;
-        background: rgba(248, 250, 252, 0.04);
-        margin-top: 0.45rem;
-        margin-bottom: 0.85rem;
-    }
     .stButton > button { border-radius: 8px; }
+    [data-testid="stMetric"] {
+        background-color: #F8FAFC;
+        border: 1px solid #E2E8F0;
+        border-radius: 10px;
+        padding: 0.55rem 0.75rem;
+    }
     </style>
     """,
     unsafe_allow_html=True,
@@ -177,14 +183,16 @@ def _build_kpi_chart(analyst: EarningsAnalyst, ticker: str) -> go.Figure:
 
     company_name = df["company"].iloc[0]
     fig.update_layout(
+        template="plotly_white",
         title=f"{company_name} ({ticker}) — Revenue & Margin Trend",
         height=310,
         margin=dict(l=20, r=20, t=42, b=28),
         legend=dict(orientation="h", yanchor="bottom", y=-0.30, xanchor="center", x=0.5),
         yaxis=dict(title="USD Millions ($M)", rangemode="tozero"),
         yaxis2=dict(title="Margin (%)", overlaying="y", side="right", showgrid=False),
-        plot_bgcolor="rgba(0,0,0,0)",
-        paper_bgcolor="rgba(0,0,0,0)",
+        plot_bgcolor="#FFFFFF",
+        paper_bgcolor="#FFFFFF",
+        font=dict(color="#0F172A"),
     )
     return fig
 
@@ -506,7 +514,14 @@ def main() -> None:
                 title="Normalized USD Millions Comparison (Q3-2025 — Note Negative Operating Loss)",
                 labels={"value": "Normalized Value (USD Millions)", "metric": "Financial Metric"},
             )
-            fig_cmp.update_layout(height=340, margin=dict(l=20, r=20, t=42, b=20))
+            fig_cmp.update_layout(
+                template="plotly_white",
+                height=340,
+                margin=dict(l=20, r=20, t=42, b=20),
+                plot_bgcolor="#FFFFFF",
+                paper_bgcolor="#FFFFFF",
+                font=dict(color="#0F172A"),
+            )
             st.plotly_chart(fig_cmp, use_container_width=True)
 
         st.markdown("### Read-Only DuckDB SQL Console")
@@ -597,7 +612,15 @@ def main() -> None:
                 color_discrete_map={"Plain Vector RAG": "#94A3B8", "Hybrid RAG": "#4F46E5"},
                 title="Plain Vector RAG vs. Hybrid RAG (SQL + BM25 + FAISS + Reranker)",
             )
-            fig_eval.update_layout(height=380, yaxis_range=[0, 114], margin=dict(l=20, r=20, t=64, b=20))
+            fig_eval.update_layout(
+                template="plotly_white",
+                height=380,
+                yaxis_range=[0, 114],
+                margin=dict(l=20, r=20, t=64, b=20),
+                plot_bgcolor="#FFFFFF",
+                paper_bgcolor="#FFFFFF",
+                font=dict(color="#0F172A"),
+            )
             st.plotly_chart(fig_eval, use_container_width=True)
 
             # Per-category table
