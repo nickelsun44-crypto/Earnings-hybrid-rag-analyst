@@ -1,0 +1,746 @@
+[
+  {
+    "source_file": "NovaCloud_Q2_2025_Earnings.pdf",
+    "company": "NovaCloud Inc.",
+    "ticker": "NCLD",
+    "fiscal_period": "Q2-2025",
+    "fiscal_quarter": "Q2",
+    "fiscal_year": 2025,
+    "page_no": 1,
+    "table_index": 0,
+    "headers": [
+      "Metric",
+      "Reported Value",
+      "Period"
+    ],
+    "rows": [
+      [
+        "Total Revenue",
+        "$1,140.0M",
+        "Q2-2025"
+      ],
+      [
+        "Gross Margin",
+        "70.0%",
+        "Q2-2025"
+      ],
+      [
+        "Operating Income",
+        "$228.0M",
+        "Q2-2025"
+      ],
+      [
+        "Operating Margin",
+        "20.0%",
+        "Q2-2025"
+      ],
+      [
+        "Net Income",
+        "$186.0M",
+        "Q2-2025"
+      ],
+      [
+        "Diluted EPS",
+        "$0.74",
+        "Q2-2025"
+      ],
+      [
+        "Free Cash Flow",
+        "$195.0M",
+        "Q2-2025"
+      ]
+    ]
+  },
+  {
+    "source_file": "NovaCloud_Q2_2025_Earnings.pdf",
+    "company": "NovaCloud Inc.",
+    "ticker": "NCLD",
+    "fiscal_period": "Q2-2025",
+    "fiscal_quarter": "Q2",
+    "fiscal_year": 2025,
+    "page_no": 2,
+    "table_index": 0,
+    "headers": [
+      "Metric",
+      "Q2-2025",
+      "Unit Note"
+    ],
+    "rows": [
+      [
+        "Total Revenue",
+        "$1,140.0M",
+        "USD Millions"
+      ],
+      [
+        "Cost of Revenue",
+        "$342.0M",
+        "USD Millions"
+      ],
+      [
+        "Gross Profit",
+        "$798.0M",
+        "USD Millions"
+      ],
+      [
+        "Gross Margin",
+        "70.0%",
+        "Percent"
+      ],
+      [
+        "Research & Development",
+        "$238.0M",
+        "USD Millions"
+      ],
+      [
+        "Sales & Marketing",
+        "$242.0M",
+        "USD Millions"
+      ],
+      [
+        "General & Administrative",
+        "$90.0M",
+        "USD Millions"
+      ],
+      [
+        "Operating Income",
+        "$228.0M",
+        "USD Millions"
+      ],
+      [
+        "Operating Margin",
+        "20.0%",
+        "Percent"
+      ],
+      [
+        "Net Income",
+        "$186.0M",
+        "USD Millions"
+      ],
+      [
+        "Net Margin",
+        "16.3%",
+        "Percent"
+      ],
+      [
+        "Diluted EPS",
+        "$0.74",
+        "USD / Share"
+      ],
+      [
+        "Free Cash Flow",
+        "$195.0M",
+        "USD Millions"
+      ],
+      [
+        "Capital Expenditures",
+        "$165.0M",
+        "USD Millions"
+      ],
+      [
+        "Cash & Equivalents",
+        "$2,610.0M",
+        "USD Millions"
+      ],
+      [
+        "Total Debt",
+        "$905.0M",
+        "USD Millions"
+      ]
+    ]
+  },
+  {
+    "source_file": "NovaCloud_Q2_2025_Earnings.pdf",
+    "company": "NovaCloud Inc.",
+    "ticker": "NCLD",
+    "fiscal_period": "Q2-2025",
+    "fiscal_quarter": "Q2",
+    "fiscal_year": 2025,
+    "page_no": 2,
+    "table_index": 1,
+    "headers": [
+      "Segment",
+      "Q2-2025",
+      "Share of Total"
+    ],
+    "rows": [
+      [
+        "Cloud Platform Revenue",
+        "$705.0M",
+        "61.8%"
+      ],
+      [
+        "AI Infrastructure Revenue",
+        "$295.0M",
+        "25.9%"
+      ],
+      [
+        "Professional Services Revenue",
+        "$140.0M",
+        "12.3%"
+      ],
+      [
+        "Total Segment Revenue",
+        "$1,140.0M",
+        "100.0%"
+      ]
+    ]
+  },
+  {
+    "source_file": "NovaCloud_Q3_2024_Earnings.pdf",
+    "company": "NovaCloud Inc.",
+    "ticker": "NCLD",
+    "fiscal_period": "Q3-2024",
+    "fiscal_quarter": "Q3",
+    "fiscal_year": 2024,
+    "page_no": 1,
+    "table_index": 0,
+    "headers": [
+      "Metric",
+      "Reported Value",
+      "Period"
+    ],
+    "rows": [
+      [
+        "Total Revenue",
+        "$1.00B",
+        "Q3-2024"
+      ],
+      [
+        "Gross Margin",
+        "71.0%",
+        "Q3-2024"
+      ],
+      [
+        "Operating Income",
+        "$190.0M",
+        "Q3-2024"
+      ],
+      [
+        "Operating Margin",
+        "19.0%",
+        "Q3-2024"
+      ],
+      [
+        "Net Income",
+        "$154.0M",
+        "Q3-2024"
+      ],
+      [
+        "Diluted EPS",
+        "$0.62",
+        "Q3-2024"
+      ],
+      [
+        "Free Cash Flow",
+        "$168.0M",
+        "Q3-2024"
+      ]
+    ]
+  },
+  {
+    "source_file": "NovaCloud_Q3_2024_Earnings.pdf",
+    "company": "NovaCloud Inc.",
+    "ticker": "NCLD",
+    "fiscal_period": "Q3-2024",
+    "fiscal_quarter": "Q3",
+    "fiscal_year": 2024,
+    "page_no": 2,
+    "table_index": 0,
+    "headers": [
+      "Metric",
+      "Q3-2024",
+      "Unit Note"
+    ],
+    "rows": [
+      [
+        "Total Revenue",
+        "$1.00B",
+        "USD Billions"
+      ],
+      [
+        "Cost of Revenue",
+        "$290.0M",
+        "USD Millions"
+      ],
+      [
+        "Gross Profit",
+        "$710.0M",
+        "USD Millions"
+      ],
+      [
+        "Gross Margin",
+        "71.0%",
+        "Percent"
+      ],
+      [
+        "Research & Development",
+        "$210.0M",
+        "USD Millions"
+      ],
+      [
+        "Sales & Marketing",
+        "$225.0M",
+        "USD Millions"
+      ],
+      [
+        "General & Administrative",
+        "$85.0M",
+        "USD Millions"
+      ],
+      [
+        "Operating Income",
+        "$190.0M",
+        "USD Millions"
+      ],
+      [
+        "Operating Margin",
+        "19.0%",
+        "Percent"
+      ],
+      [
+        "Net Income",
+        "$154.0M",
+        "USD Millions"
+      ],
+      [
+        "Net Margin",
+        "15.4%",
+        "Percent"
+      ],
+      [
+        "Diluted EPS",
+        "$0.62",
+        "USD / Share"
+      ],
+      [
+        "Free Cash Flow",
+        "$168.0M",
+        "USD Millions"
+      ],
+      [
+        "Capital Expenditures",
+        "$112.0M",
+        "USD Millions"
+      ],
+      [
+        "Cash & Equivalents",
+        "$2,450.0M",
+        "USD Millions"
+      ],
+      [
+        "Total Debt",
+        "$920.0M",
+        "USD Millions"
+      ]
+    ]
+  },
+  {
+    "source_file": "NovaCloud_Q3_2024_Earnings.pdf",
+    "company": "NovaCloud Inc.",
+    "ticker": "NCLD",
+    "fiscal_period": "Q3-2024",
+    "fiscal_quarter": "Q3",
+    "fiscal_year": 2024,
+    "page_no": 2,
+    "table_index": 1,
+    "headers": [
+      "Segment",
+      "Q3-2024",
+      "Share of Total"
+    ],
+    "rows": [
+      [
+        "Cloud Platform Revenue",
+        "$620.0M",
+        "62.0%"
+      ],
+      [
+        "AI Infrastructure Revenue",
+        "$240.0M",
+        "24.0%"
+      ],
+      [
+        "Professional Services Revenue",
+        "$140.0M",
+        "14.0%"
+      ],
+      [
+        "Total Segment Revenue",
+        "$1,000.0M",
+        "100.0%"
+      ]
+    ]
+  },
+  {
+    "source_file": "NovaCloud_Q3_2025_Earnings.pdf",
+    "company": "NovaCloud Inc.",
+    "ticker": "NCLD",
+    "fiscal_period": "Q3-2025",
+    "fiscal_quarter": "Q3",
+    "fiscal_year": 2025,
+    "page_no": 1,
+    "table_index": 0,
+    "headers": [
+      "Metric",
+      "Reported Value",
+      "Period"
+    ],
+    "rows": [
+      [
+        "Total Revenue",
+        "$1.20B",
+        "Q3-2025"
+      ],
+      [
+        "Gross Margin",
+        "67.0%",
+        "Q3-2025"
+      ],
+      [
+        "Operating Income",
+        "$174.0M",
+        "Q3-2025"
+      ],
+      [
+        "Operating Margin",
+        "14.5%",
+        "Q3-2025"
+      ],
+      [
+        "Net Income",
+        "$144.0M",
+        "Q3-2025"
+      ],
+      [
+        "Diluted EPS",
+        "$0.58",
+        "Q3-2025"
+      ],
+      [
+        "Free Cash Flow",
+        "$118.0M",
+        "Q3-2025"
+      ]
+    ]
+  },
+  {
+    "source_file": "NovaCloud_Q3_2025_Earnings.pdf",
+    "company": "NovaCloud Inc.",
+    "ticker": "NCLD",
+    "fiscal_period": "Q3-2025",
+    "fiscal_quarter": "Q3",
+    "fiscal_year": 2025,
+    "page_no": 2,
+    "table_index": 0,
+    "headers": [
+      "Metric",
+      "Q3-2025",
+      "Unit Note"
+    ],
+    "rows": [
+      [
+        "Total Revenue",
+        "$1.20B",
+        "USD Billions"
+      ],
+      [
+        "Cost of Revenue",
+        "$396.0M",
+        "USD Millions"
+      ],
+      [
+        "Gross Profit",
+        "$804.0M",
+        "USD Millions"
+      ],
+      [
+        "Gross Margin",
+        "67.0%",
+        "Percent"
+      ],
+      [
+        "Research & Development",
+        "$264.0M",
+        "USD Millions"
+      ],
+      [
+        "Sales & Marketing",
+        "$262.0M",
+        "USD Millions"
+      ],
+      [
+        "General & Administrative",
+        "$104.0M",
+        "USD Millions"
+      ],
+      [
+        "Operating Income",
+        "$174.0M",
+        "USD Millions"
+      ],
+      [
+        "Operating Margin",
+        "14.5%",
+        "Percent"
+      ],
+      [
+        "Net Income",
+        "$144.0M",
+        "USD Millions"
+      ],
+      [
+        "Net Margin",
+        "12.0%",
+        "Percent"
+      ],
+      [
+        "Diluted EPS",
+        "$0.58",
+        "USD / Share"
+      ],
+      [
+        "Free Cash Flow",
+        "$118.0M",
+        "USD Millions"
+      ],
+      [
+        "Capital Expenditures",
+        "$248.0M",
+        "USD Millions"
+      ],
+      [
+        "Cash & Equivalents",
+        "$2,540.0M",
+        "USD Millions"
+      ],
+      [
+        "Total Debt",
+        "$900.0M",
+        "USD Millions"
+      ]
+    ]
+  },
+  {
+    "source_file": "NovaCloud_Q3_2025_Earnings.pdf",
+    "company": "NovaCloud Inc.",
+    "ticker": "NCLD",
+    "fiscal_period": "Q3-2025",
+    "fiscal_quarter": "Q3",
+    "fiscal_year": 2025,
+    "page_no": 2,
+    "table_index": 1,
+    "headers": [
+      "Segment",
+      "Q3-2025",
+      "Share of Total"
+    ],
+    "rows": [
+      [
+        "Cloud Platform Revenue",
+        "$730.0M",
+        "60.8%"
+      ],
+      [
+        "AI Infrastructure Revenue",
+        "$330.0M",
+        "27.5%"
+      ],
+      [
+        "Professional Services Revenue",
+        "$140.0M",
+        "11.7%"
+      ],
+      [
+        "Total Segment Revenue",
+        "$1,200.0M",
+        "100.0%"
+      ]
+    ]
+  },
+  {
+    "source_file": "VertexMotors_Q3_2025_Earnings.pdf",
+    "company": "Vertex Motors Corp.",
+    "ticker": "VTXM",
+    "fiscal_period": "Q3-2025",
+    "fiscal_quarter": "Q3",
+    "fiscal_year": 2025,
+    "page_no": 1,
+    "table_index": 0,
+    "headers": [
+      "Metric",
+      "Reported Value",
+      "Period"
+    ],
+    "rows": [
+      [
+        "Total Revenue",
+        "$4.40B",
+        "Q3-2025"
+      ],
+      [
+        "Gross Margin",
+        "12.0%",
+        "Q3-2025"
+      ],
+      [
+        "Operating Income",
+        "($185.0M)",
+        "Q3-2025"
+      ],
+      [
+        "Operating Margin",
+        "(4.2%)",
+        "Q3-2025"
+      ],
+      [
+        "Net Income",
+        "($220.0M)",
+        "Q3-2025"
+      ],
+      [
+        "Diluted EPS",
+        "($0.48)",
+        "Q3-2025"
+      ],
+      [
+        "Free Cash Flow",
+        "($310.0M)",
+        "Q3-2025"
+      ]
+    ]
+  },
+  {
+    "source_file": "VertexMotors_Q3_2025_Earnings.pdf",
+    "company": "Vertex Motors Corp.",
+    "ticker": "VTXM",
+    "fiscal_period": "Q3-2025",
+    "fiscal_quarter": "Q3",
+    "fiscal_year": 2025,
+    "page_no": 2,
+    "table_index": 0,
+    "headers": [
+      "Metric",
+      "Q3-2025",
+      "Unit Note"
+    ],
+    "rows": [
+      [
+        "Total Revenue",
+        "$4.40B",
+        "USD Billions"
+      ],
+      [
+        "Cost of Revenue",
+        "$3,872.0M",
+        "USD Millions"
+      ],
+      [
+        "Gross Profit",
+        "$528.0M",
+        "USD Millions"
+      ],
+      [
+        "Gross Margin",
+        "12.0%",
+        "Percent"
+      ],
+      [
+        "Research & Development",
+        "$410.0M",
+        "USD Millions"
+      ],
+      [
+        "Sales & Marketing",
+        "$198.0M",
+        "USD Millions"
+      ],
+      [
+        "General & Administrative",
+        "$105.0M",
+        "USD Millions"
+      ],
+      [
+        "Operating Income",
+        "($185.0M)",
+        "USD Millions (Loss)"
+      ],
+      [
+        "Operating Margin",
+        "(4.2%)",
+        "Percent (Loss)"
+      ],
+      [
+        "Net Income",
+        "($220.0M)",
+        "USD Millions (Loss)"
+      ],
+      [
+        "Net Margin",
+        "(5.0%)",
+        "Percent (Loss)"
+      ],
+      [
+        "Diluted EPS",
+        "($0.48)",
+        "USD / Share (Loss)"
+      ],
+      [
+        "Free Cash Flow",
+        "($310.0M)",
+        "USD Millions (Outflow)"
+      ],
+      [
+        "Capital Expenditures",
+        "$490.0M",
+        "USD Millions"
+      ],
+      [
+        "Cash & Equivalents",
+        "$3,850.0M",
+        "USD Millions"
+      ],
+      [
+        "Total Debt",
+        "$2,940.0M",
+        "USD Millions"
+      ]
+    ]
+  },
+  {
+    "source_file": "VertexMotors_Q3_2025_Earnings.pdf",
+    "company": "Vertex Motors Corp.",
+    "ticker": "VTXM",
+    "fiscal_period": "Q3-2025",
+    "fiscal_quarter": "Q3",
+    "fiscal_year": 2025,
+    "page_no": 2,
+    "table_index": 1,
+    "headers": [
+      "Segment",
+      "Q3-2025",
+      "Share of Total"
+    ],
+    "rows": [
+      [
+        "EV Division Revenue",
+        "$1,850.0M",
+        "42.0%"
+      ],
+      [
+        "Hybrid & ICE Revenue",
+        "$2,120.0M",
+        "48.2%"
+      ],
+      [
+        "Energy & Services Revenue",
+        "$430.0M",
+        "9.8%"
+      ],
+      [
+        "Total Segment Revenue",
+        "$4,400.0M",
+        "100.0%"
+      ]
+    ]
+  }
+]

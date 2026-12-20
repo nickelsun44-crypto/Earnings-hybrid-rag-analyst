@@ -1,0 +1,162 @@
+[
+  {
+    "id": "NUM-01",
+    "category": "numeric",
+    "expected_intent": "SQL",
+    "question": "What was NovaCloud's total revenue in Q3-2025 in millions?",
+    "expected_facts": ["1,200.0M", "1200"],
+    "expected_citations": ["NCLD Q3-2025 p.2"],
+    "answerable": true,
+    "notes": "Tests unit normalization from $1.20B in table to $1,200.0M."
+  },
+  {
+    "id": "NUM-02",
+    "category": "numeric",
+    "expected_intent": "SQL",
+    "question": "What was Vertex Motors' operating income and operating margin in Q3-2025?",
+    "expected_facts": ["-185.0M", "-4.2%"],
+    "expected_citations": ["VTXM Q3-2025 p.2"],
+    "answerable": true,
+    "notes": "Tests accounting sign normalization for ($185.0M) and (4.2%)."
+  },
+  {
+    "id": "NUM-03",
+    "category": "numeric",
+    "expected_intent": "SQL",
+    "question": "What was NovaCloud's AI Infrastructure revenue in Q3-2025?",
+    "expected_facts": ["330.0M"],
+    "expected_citations": ["NCLD Q3-2025 p.2"],
+    "answerable": true,
+    "notes": "Segment table extraction check."
+  },
+  {
+    "id": "NUM-04",
+    "category": "numeric",
+    "expected_intent": "SQL",
+    "question": "Compare total revenue and operating margin between NovaCloud (NCLD) and Vertex Motors (VTXM) in Q3-2025.",
+    "expected_facts": ["1,200.0M", "4,400.0M", "14.5%", "-4.2%"],
+    "expected_citations": ["NCLD Q3-2025 p.2", "VTXM Q3-2025 p.2"],
+    "answerable": true,
+    "notes": "Cross-company comparison with mixed units and negative margin."
+  },
+  {
+    "id": "YOY-01",
+    "category": "yoy_ratio",
+    "expected_intent": "SQL",
+    "question": "What was NovaCloud's YoY revenue growth in Q3-2025?",
+    "expected_facts": ["1,000.0M", "1,200.0M", "+20.0%"],
+    "expected_citations": ["NCLD Q3-2025 p.2", "NCLD Q3-2024 p.2"],
+    "answerable": true,
+    "notes": "YoY calculation across two separate filings ($1.00B -> $1.20B)."
+  },
+  {
+    "id": "YOY-02",
+    "category": "yoy_ratio",
+    "expected_intent": "SQL",
+    "question": "How much did NovaCloud's operating margin change QoQ in Q3-2025?",
+    "expected_facts": ["20.0%", "14.5%", "-550 bps"],
+    "expected_citations": ["NCLD Q3-2025 p.2", "NCLD Q2-2025 p.2"],
+    "answerable": true,
+    "notes": "Sequential bps calculation across Q2-2025 and Q3-2025."
+  },
+  {
+    "id": "YOY-03",
+    "category": "yoy_ratio",
+    "expected_intent": "SQL",
+    "question": "What was NovaCloud's Debt-to-Cash ratio in Q3-2025?",
+    "expected_facts": ["0.35x", "900.0", "2540.0"],
+    "expected_citations": ["NCLD Q3-2025 p.2"],
+    "answerable": true,
+    "notes": "Derived ratio check computed in Python/DuckDB."
+  },
+  {
+    "id": "YOY-04",
+    "category": "yoy_ratio",
+    "expected_intent": "SQL",
+    "question": "What was NovaCloud's Free Cash Flow margin as a % of revenue in Q3-2025?",
+    "expected_facts": ["9.8%", "118.0", "1200.0"],
+    "expected_citations": ["NCLD Q3-2025 p.2"],
+    "answerable": true,
+    "notes": "Derived FCF margin ratio."
+  },
+  {
+    "id": "NAR-01",
+    "category": "narrative",
+    "expected_intent": "RAG",
+    "question": "What is NovaCloud's Q4-2025 revenue and operating margin guidance?",
+    "expected_facts": ["1,260M", "1,290M", "16.0%", "17.0%"],
+    "expected_citations": ["NCLD Q3-2025 p.4"],
+    "answerable": true,
+    "notes": "Section-aware Guidance retrieval."
+  },
+  {
+    "id": "NAR-02",
+    "category": "narrative",
+    "expected_intent": "RAG",
+    "question": "What key risk factors did NovaCloud disclose in Q3-2025 regarding GPU utilization and third-party leases?",
+    "expected_facts": ["utilization", "depreciation", "lease"],
+    "expected_citations": ["NCLD Q3-2025 p.4"],
+    "answerable": true,
+    "notes": "Risk Factors section retrieval."
+  },
+  {
+    "id": "NAR-03",
+    "category": "narrative",
+    "expected_intent": "RAG",
+    "question": "What battery and EV pricing risks did Vertex Motors disclose in Q3-2025?",
+    "expected_facts": ["lithium", "tariff", "pricing"],
+    "expected_citations": ["VTXM Q3-2025 p.4"],
+    "answerable": true,
+    "notes": "Cross-company Risk Factors retrieval."
+  },
+  {
+    "id": "HYB-01",
+    "category": "hybrid",
+    "expected_intent": "HYBRID",
+    "question": "Why did NovaCloud's operating margin drop in Q3-2025?",
+    "expected_facts": ["14.5%", "19.0%", "depreciation", "18.0M", "61%"],
+    "expected_citations": ["NCLD Q3-2025 p.2", "NCLD Q3-2025 p.3"],
+    "answerable": true,
+    "notes": "Flagship hybrid query: merges DuckDB YoY/QoQ margin math + MD&A causal commentary."
+  },
+  {
+    "id": "HYB-02",
+    "category": "hybrid",
+    "expected_intent": "HYBRID",
+    "question": "Why did Vertex Motors report an operating loss in Q3-2025?",
+    "expected_facts": ["-185.0M", "-4.2%", "410.0M", "battery"],
+    "expected_citations": ["VTXM Q3-2025 p.2", "VTXM Q3-2025 p.3"],
+    "answerable": true,
+    "notes": "Hybrid negative-sign normalization + MD&A explanation."
+  },
+  {
+    "id": "UNANS-01",
+    "category": "unanswerable",
+    "expected_intent": "SQL",
+    "question": "What was NovaCloud's customer churn rate in Q3-2025?",
+    "expected_facts": ["Not found in uploaded filings"],
+    "expected_citations": [],
+    "answerable": false,
+    "notes": "Metric absent from all uploaded PDFs; must abstain."
+  },
+  {
+    "id": "UNANS-02",
+    "category": "unanswerable",
+    "expected_intent": "SQL",
+    "question": "What was the CEO salary and total compensation at Vertex Motors in Q3-2025?",
+    "expected_facts": ["Not found in uploaded filings"],
+    "expected_citations": [],
+    "answerable": false,
+    "notes": "Executive compensation not reported; must abstain."
+  },
+  {
+    "id": "UNANS-03",
+    "category": "unanswerable",
+    "expected_intent": "SQL",
+    "question": "What was Apple (AAPL) total revenue in Q3-2025?",
+    "expected_facts": ["Not found in uploaded filings"],
+    "expected_citations": [],
+    "answerable": false,
+    "notes": "Ticker not uploaded; must abstain."
+  }
+]

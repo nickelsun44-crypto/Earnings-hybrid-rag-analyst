@@ -1,0 +1,6 @@
+{
+  "backend": "tfidf_svd",
+  "model": "TF-IDF(1,2)+TruncatedSVD(45)",
+  "dim": 45,
+  "num_chunks": 46
+}

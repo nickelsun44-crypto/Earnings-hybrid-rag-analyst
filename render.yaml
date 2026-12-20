@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: earnings-hybrid-rag
+    runtime: python
+    plan: free
+    region: oregon
+    buildCommand: >-
+      pip install --upgrade pip &&
+      pip install -r requirements.txt &&
+      python scripts/generate_sample_pdfs.py &&
+      python pipelines/run_pipeline.py &&
+      python eval/run_eval.py
+    startCommand: >-
+      streamlit run app/ui_streamlit.py
+      --server.port $PORT
+      --server.address 0.0.0.0
+      --server.headless true
+      --server.enableCORS false
+      --server.enableXsrfProtection false
+    healthCheckPath: /_stcore/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.10.14
+      - key: EMBEDDING_BACKEND
+        value: tfidf_svd
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
